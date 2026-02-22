@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="scripts/scripts.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compra — MarketVibe</title>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="navbar-inner">
+            <a href="index.html" class="navbar-brand">🛍 MarketVibe</a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="quienes.html">Quiénes somos</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="carrito.html">🛒 Carrito <span class="cart-count"></span></a></li>
+                <li><a href="busqueda.html">Buscar</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <h1>Mi Carrito</h1>
+        <div id="carrito-vacio">
+            <p style="font-size:3rem;">🛒</p>
+            <p>Tu carrito está vacío.</p>
+            <p><a href="catalogo.html">Ir al catálogo</a> para agregar productos.</p>
+        </div>
+
+        <table id="tabla-carrito">
+            <thead>
+                <tr>
+                    <th>Imagen</th>
+                    <th>Producto</th>
+                    <th>Cantidad</th>
+                    <th>Precio</th>
+                    <th>Subtotal</th>
+                    <th>Eliminar</th>
+                </tr>
+            </thead>
+            <tbody id="cuerpoCarrito">
+            </tbody>
+        </table>
+
+        <div id="resumen-carrito">
+            <p>Subtotal: <span id="sub-total">$0</span></p>
+            <p>Envío: <span>Gratis</span></p>
+            <p><strong>Total: <span id="grand-total">$0</span></strong></p>
+        </div>
+
+
+        <div class="carrito-acciones">
+            <button class="btn-vaciar" id="btn-vaciar">🗑 Vaciar carrito</button>
+            <button class="btn-pagar">💳 Proceder al Pago</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 MarketVibe. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="scripts/scripts.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro — MarketVibe</title>
+</head>
+
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN SUPERIOR -->
+    <nav class="navbar">
+        <div class="navbar-inner">
+            <a href="index.html" class="navbar-brand">🛍 MarketVibe</a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="quienes.html">Quiénes somos</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="carrito.html">🛒 Carrito <span class="cart-count"></span></a></li>
+                <li><a href="busqueda.html">Buscar</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <h1>Crear Cuenta</h1>
+
+        <!-- FORMULARIO -->
+        <form id="form-registro" novalidate>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required minlength="2">
+
+            <label for="apellido">Apellido:</label>
+            <input type="text" id="apellido" name="apellido" placeholder="Tu apellido" required minlength="2">
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required
+                   pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}">
+
+            <label for="contrasena">Contraseña (mínimo 6 caracteres):</label>
+            <input type="password" id="contrasena" name="contrasena" placeholder="Contraseña" required minlength="6" maxlength="30">
+
+            <label for="fecha-nac">Fecha de nacimiento:</label>
+            <input type="date" id="fecha-nac" name="fecha-nac" required min="1900-01-01" max="2007-12-31">
+
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="Ej: 9611234567" required
+                   pattern="[0-9]{10}" minlength="10" maxlength="10">
+
+            <div class="terms-container">
+                <h3>Términos y Condiciones</h3>
+                <p><strong>1. Aceptación de los términos:</strong> Al crear una cuenta, aceptas cumplir con estos términos y condiciones de uso.</p>
+                <p><strong>2. Privacidad:</strong> Tus datos personales serán tratados conforme a nuestra política de privacidad. No compartiremos tu información con terceros sin tu consentimiento.</p>
+                <p><strong>3. Uso de la cuenta:</strong> Eres responsable de mantener la confidencialidad de tu contraseña y de todas las actividades que ocurran en tu cuenta.</p>
+                <p><strong>4. Veracidad de la información:</strong> Garantizas que la información proporcionada es verdadera, completa y actualizada.</p>
+                <p><strong>5. Comunicaciones:</strong> Aceptas recibir comunicaciones electrónicas relacionadas con tu cuenta y nuestros servicios.</p>
+                <p><strong>6. Modificaciones:</strong> Nos reservamos el derecho de modificar estos términos en cualquier momento, notificando los cambios a través de la plataforma.</p>
+                <p><strong>7. Terminación:</strong> Podemos suspender o cancelar tu cuenta si violas estos términos.</p>
+            </div>
+
+            <div class="checkbox-row">
+                <input type="checkbox" id="terms" name="terms">
+                <label for="terms">Acepto los términos y condiciones</label>
+            </div>
+
+            <button type="submit" id="btn-submit" class="btn-submit">Registrarse</button>
+        </form>
+
+        <!-- MENSAJE ÉXITO -->
+        <div id="msg-exito" class="msg-exito">
+            <h2>✅ ¡Registro exitoso!</h2>
+            <p>Tu cuenta ha sido creada correctamente. Bienvenido a MarketVibe.</p>
+            <br>
+            <a href="index.html" class="btn-submit" style="display:inline-block; text-decoration:none; padding:12px 30px;">Ir al inicio</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 MarketVibe. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
